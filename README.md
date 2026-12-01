@@ -1,6 +1,6 @@
 # Audio Region Exporter
  
-"Audio Region Exporter" _(Audio_Region_Exporter.lua)_ is a Lua script for Ardour 9.10+ (and Harrison Mixbus) that will batch-export selected audio regions.
+"Audio Region Exporter" _(Audio_Region_Exporter.lua)_ is a Lua script for Ardour v9.10+ (and Harrison Mixbus v12+) that will batch-export selected audio regions.
 
 ![Audio Region Exporter - Main Window](https://github.com/GhostsonAcid/Audio_Region_Exporter/blob/main/Images/Audio%20Region%20Exporter%20-%20Main%20Window%20(1).png)
 
@@ -42,23 +42,23 @@ As the main GUI for _Audio Region Exporter_ states, this script exports the full
 
 ## Installation
 
-Simply [download the script](https://github.com/GhostsonAcid/Audio_Region_Exporter/blob/main/Audio_Region_Exporter.lua), and then do the following based on your OS:
+Simply [click here to download the Audio_Region_Exporter.lua (v1.0) file](https://github.com/GhostsonAcid/Audio_Region_Exporter/releases/download/v1.0/Audio_Region_Exporter.lua), and then do the following based on your OS:
 
 ### GNU/Linux:
 
-1. Navigate to the $HOME/.config/ardour9/scripts folder.
+1. Navigate to the $HOME/.config/ardour9(or)mixbus12/scripts folder.
 2. Place Audio_Region_Exporter.lua in that scripts folder.
 3. _(continues below...)_
 
 ### macOS/Mac OS X:
 
-1. Open a Finder window, press cmd-shift-G, and type-in: ~/Library/Preferences/Ardour9/scripts/
+1. Open a Finder window, press cmd-shift-G, and type-in: ~/Library/Preferences/Ardour9(or)Mixbus12/scripts/
 2. Place Audio_Region_Exporter.lua in that scripts folder.
 3. _(continues below...)_
 
 ### Windows:
 
-1. Navigate to the %localappdata%\ardour9\scripts folder.
+1. Navigate to the %localappdata%\ardour9(or)mixbus12\scripts folder.
 2. Place Audio_Region_Exporter.lua in that scripts folder.
 3. _(continues below...)_
 
@@ -66,7 +66,7 @@ Simply [download the script](https://github.com/GhostsonAcid/Audio_Region_Export
 
 3. Open Ardour and go to _Edit → Lua Scripts → Script Manager._
 4. Select an "Action" (e.g. "Action 1", etc.) that is "Unset", then click "Add/Set" at the bottom-left.
-5. Click "Refresh", and then find and select Audio Region Exporter in the "Shortcut" drop-down menu.
+5. Click "Refresh", and then find and select _Audio Region Exporter_ in the "Shortcut" drop-down menu.
 6. Click "Add" and then close the Script Manager window.
 7. Audio Region Exporter now exists as an easy-access button in the top-right of the DAW.
 
@@ -78,4 +78,4 @@ Simply [download the script](https://github.com/GhostsonAcid/Audio_Region_Export
 
 _~Enjoy!_
 
-_J. K. Lookinland_
+J. K. Lookinland
