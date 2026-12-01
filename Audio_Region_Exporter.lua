@@ -5,7 +5,7 @@ ardour {
   author = "Joseph K. Lookinland",
   description = [[This script lets you quickly export each selected
   audio region as an individual file, and in a location of your choice.
-  (v1.0 Pre-release) (2026-11-22)]]
+  (v1.0) (2026-12-1)]]
 }
 
 function factory() return function()
@@ -353,7 +353,7 @@ function factory() return function()
   ----------------------------------------------------------------
 
   local dialog = LuaDialog.Dialog(
-      "Audio Region Exporter (v1.0 Pre-release)",
+      "Audio Region Exporter (v1.0)",
       {
           {type = "heading", title = "Select an export preset and destination:"},
           {type = "dropdown", key = "preset_option", title = "Export Preset", values = dropdown_preset_values, default = dropdown_preset_labels[1]},
