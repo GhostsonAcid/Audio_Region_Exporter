@@ -3,9 +3,9 @@ ardour {
   ["type"] = "EditorAction",
   name = "Audio Region Exporter",
   author = "Joseph K. Lookinland",
-  description = [[This script lets you quickly export each selected
-  audio region as an individual file, and in a location of your choice.
-  (v1.0) (2026-12-1)]]
+  description = [[       This script lets you quickly export each selected
+  audio region as an individual file, and in a location of
+  your choice. (v1.0) (2026-12-1)]]
 }
 
 function factory() return function()
